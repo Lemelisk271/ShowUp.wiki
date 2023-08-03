@@ -1,5 +1,3 @@
-# Features
-
 ## Landing Page
 1. The landing page '/' contains four sections vertically aligned.
 2. Section 1 had a title and intro text on the left and an infographic on the right.
@@ -11,3 +9,10 @@
     - If the user is not logged in, then the link id disabled - light grey text with no rollover or click events.
 8. Section 4 had a "Join Meetup" button center horizontally.
     - If the user is logged in, then the button doesn't appear.
+
+## View List of All Groups
+1. There are two ways to get to the group list page:
+    1. On the home page, click the "Gee all groups" link in Section 2.
+    2. On any page, open the user drop down menu and click on the "View Groups" menu option.
+2. The group list page should contain two headers: a grey header with the text of "Events" and an underlined teal header with the text of "Groups".
+3. The group list 
