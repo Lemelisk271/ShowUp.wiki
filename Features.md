@@ -173,3 +173,15 @@
 3. When the update form submission is successful, the user is navigated to the updated event's details page.
 4. The updated event's detail page should display the updated information.
     - No refresh should be necessary.
+
+## Delete an Event
+1. Clicking on the "Delete" button on the event's details page will open a confirmation modal popup window that should contain:
+    1. A title "Confirm Delete"
+    2. A message "Are you sure you want to remove this event?"
+    3. A red button "Yes (Delete Event)"
+    4. A grey button "No (Keep Event)"
+2. Clicking the "Delete button on the event's detail page will not delete the event.
+    - Clicking the "Yes (Delete Event)" button in the confirmation modal should delete the event.
+3. After the event is deleted it will be removed from the event list in group's detail page and in the event list page.
+    - No refresh should be necessary.
+4. After an event is deleted, the use will be automatically be navigated to the group's details page for the group that was associated with the deleted event.
