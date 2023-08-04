@@ -143,3 +143,33 @@
 12. When an event is successfully created, the user should automatically be navigated to the new event's detail page.
 13. Navigating away and back to the create event form resets any errors and clears all data entered.
     - It displays the default state (no errors, empty inputs, and button disabled)
+
+## Update a Group
+1. Clicking "Update" on the group's detail page navigates the user to the update group form which looks the same as the create a new group form, but pre-populated with the values stored in the database for that group.
+    1. The title changed to "Update your group"
+    2. The submit button text changed to "Update Group."
+2. Navigating to the update group form as a user who is logged-in but does not own the group or as a user who is not logged-in will not show the update group form an automatically navigate the user to the landing page.
+3. When the update form submission is successful, the user is navigated to the updated group's details page.
+4. The updated group's detail page should display the updated information.
+    - No refresh should be necessary.
+
+## Delete a Group
+1. Clicking the "Delete" button on the group's detail page will open a confirmation modal popup window that will contain:
+    1. A title "Confirm Delete"
+    2. A message: "Are you sure you want to remove this group?"
+    3. A red button: "Yes (Delete Group)"
+    4: A grey button: "No (Keep Group)"
+2. Clicking the "Delete" button on the group's detail page will now delete the group.
+    - Clicking the "Yes (Delete Group)" button in the confirmation modal will delete the group.
+3. After the group is deleted, it will be removed from the group list in the group list page.
+    - No refresh should be necessary.
+4. After the group is deleted, the user will be automatically be navigated to the group list page.
+
+## Update an Event
+1. Clicking "Update" on the event's detail page navigates the user to the update event form which looks the same as the create a new event form, but pre-populated with the values stored in the database for that event.
+    1. The title changed to "Update your event"
+    2. The submit button text changed to "Update Event."
+2. Navigating to the update event form as a user who is logged-in but does not own the event or as a user who is not logged-in will not show the update event form an automatically navigate the user to the landing page.
+3. When the update form submission is successful, the user is navigated to the updated event's details page.
+4. The updated event's detail page should display the updated information.
+    - No refresh should be necessary.
