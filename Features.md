@@ -64,3 +64,22 @@
     6. Description below the thumbnail image of the event
 4. There should be a centered dot between the start date and start time of the event.
 5. Each item in the list of events should have a pointer cursor on rollover anywhere on the list item.
+
+## View Event Details
+1. If the user clicks anywhere on the event item in the group list page, the user should be navigated to the event's detail page.
+2. The event's details page should include:
+    1. Breadcrumb link to return to the event list page (not the group details page)
+    2. The event's name
+    3. The host of the event
+    4. An event image
+    5. An event info box
+    6. a group info box
+3. The event info box should include:
+    1. Clock icon with "START" and "END" labels with the associated dates and times.
+    2. Money icon followed by price (with a dollar sign) or "FREE" if the price is zero.
+    3. a Map pin icon followed by "In person or Online
+    4. A "Description" heading
+    5. The event's description
+4. There should be a centered dot between the start date and time and between the end date and time.
+5. The user on the events page should see a label of "Hosted by" followed by the first and last name of the user that created the event.
+6. On the events details page, if the current user is logged-in and created the event, there should be "Update and Delete" dark grey buttons.
