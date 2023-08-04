@@ -26,3 +26,28 @@
 6. The should be a centered dot between the number of events and the "Public"/"Private" text.
 7. Each item in the list of groups should have a pointer cursor on rollover anywhere on the list item.
 8. A horizontal line should be between each of the items in in the group list.
+
+## View Group Details
+1. If the user clicks anywhere on the group item in the group list page, the user should be navigated to the group's detail page.
+2. A group's details page should include:
+    1. Breadcrumb link to return to the groups list
+    2. The group's image
+    3. The group's name
+    4. The group's location
+    5. The number of events followed.
+    6. The group type ("Public"/"Private")
+    7. The organizer
+    8. A "Join this group" button (red background)
+    9. A "What we're about" heading
+    10. The group's description
+    11. A list of all the group's events.
+3. There should be a centered dot between the number of events and the event type ("Public"/"Private")
+4. The organizer on the group details page should be a label of "Organized by" followed by the first and last name of the user who created the group.
+5. On the group details page, if the current user is logged-in but did NOT create the group, there should be a red "Join this group" button.
+6. On the group details page, if the current user is NOT logged-in, the "Join the group" button should be hidden.
+7. On the group details page, if the current user is logged-in and is the group's creator the "Join the group" button should be hidden.
+8. When the "Join the group button is clicked, it should open an alert with the text "Feature coming soon".
+9. On the group details page, if the current user is logged-in and created the group, there should be three buttons:
+    1. Create Event
+    2. Update
+    3. Delete
