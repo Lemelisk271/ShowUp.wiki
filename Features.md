@@ -15,4 +15,14 @@
     1. On the home page, click the "Gee all groups" link in Section 2.
     2. On any page, open the user drop down menu and click on the "View Groups" menu option.
 2. The group list page should contain two headers: a grey header with the text of "Events" and an underlined teal header with the text of "Groups".
-3. The group list 
+3. The group list page should contain a caption of "Groups in Showup"
+4. The group list page should contain a list of all the groups.
+5. Each item in the list of groups should contain:
+    1. Thumbnail image
+    2. Name
+    3. Location
+    4. Description
+    5. Number of events followed by the label "events" and the text of "Public or Private"
+6. The should be a centered dot between the number of events and the "Public"/"Private" text.
+7. Each item in the list of groups should have a pointer cursor on rollover anywhere on the list item.
+8. A horizontal line should be between each of the items in in the group list.
