@@ -125,3 +125,21 @@
 9. When the group is successfully created, the user is automatically be navigated to the new group's page.
 10. Navigating away and back to the create group form resets any errors and clears all the data entered.
     - It will display the default state (no errors, empty inputs, button disabled)
+
+## Create an Event
+1. If the "Create event" button on the group details page is clicked, the user should be navigated to the create event form page.
+2. The create event form page should contain:
+    - Title: "Create a new event for <group name>" where '<group name>' is replaced with the name of the group that the event is being created for.
+3. The create event form page has a text input with a label of "What is the name of your event?" and a placeholder of "Event Name"
+4. The create event form page has a select input with a label of "Is this in-person or online.
+    - With options of "In Person" and "Online"
+5. The create event form page has a number input with the label of "What is the price for your event?" and a placeholder of "0".
+6. The create event form page has a text input with the label of "When does your event start?" and a placeholder of "MM/DD/YYYY, HH/mm PM"
+7. The create event form page has a text input with the label of "When does your event end?" and a placeholder of "MM/DD/YYYY, HH/mm PM"
+8. The create event form page has a text input with a label of "Please add an image url for your event below:" and a placeholder of "Image URL"
+9. The create event form page has a description text area with a label of "Please describe your event" and a placeholder of "Please include at least 30 characters.
+10. The submit button should have the text of "Create Event"
+11. Validation messages show under each field with an error if the user tries to submit an incomplete form.
+12. When an event is successfully created, the user should automatically be navigated to the new event's detail page.
+13. Navigating away and back to the create event form resets any errors and clears all data entered.
+    - It displays the default state (no errors, empty inputs, and button disabled)
