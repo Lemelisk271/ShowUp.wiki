@@ -131,7 +131,7 @@
 2. The create event form page should contain:
     - Title: "Create a new event for <group name>" where '<group name>' is replaced with the name of the group that the event is being created for.
 3. The create event form page has a text input with a label of "What is the name of your event?" and a placeholder of "Event Name"
-4. The create event form page has a select input with a label of "Is this in-person or online.
+4. The create event form page has a select input with a label of "Is this in-person or online?"
     - With options of "In Person" and "Online"
 5. The create event form page has a number input with the label of "What is the price for your event?" and a placeholder of "0".
 6. The create event form page has a text input with the label of "When does your event start?" and a placeholder of "MM/DD/YYYY, HH/mm PM"
