@@ -55,6 +55,7 @@
 ## View Events for a Group
 1. The list of events on the group details page should begin with an "Events" heading followed by the number of total events for that group in parentheses.
 2. The list of events on the group details page should be ordered by date of the event with the most upcoming events at the top.
+    - However, past events (events that have already happened), should always be at the bottom of the list.
 3. Each item in the list of events contains:
     1. Thumbnail image on the left of the date/time
     2. start date
@@ -83,3 +84,16 @@
 4. There should be a centered dot between the start date and time and between the end date and time.
 5. The user on the events page should see a label of "Hosted by" followed by the first and last name of the user that created the event.
 6. On the events details page, if the current user is logged-in and created the event, there should be "Update and Delete" dark grey buttons.
+
+## View List of All Events
+
+1. There must be 2 ways to the to the event list page:
+    1. On the home page, click "Find an event" link in section 3
+    2. On any page, open the user drop down menu and click the "View Events" menu option.
+2. The event list page should contain two headers:
+    1. An underlined teal header with the text of "Events"
+    2. A grey header with the text of "Groups"
+3. The event list page should contain a caption of "Events in Showup"
+4. Content of each event list item should have a pointer cursor on rollover anywhere on the list item.
+5. A horizontal line should be between each of the items in the event list.
+6. The list of events on the event list page should be ordered by date of the event with the most upcoming events at the top.
