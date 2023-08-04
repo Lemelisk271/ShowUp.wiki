@@ -86,7 +86,6 @@
 6. On the events details page, if the current user is logged-in and created the event, there should be "Update and Delete" dark grey buttons.
 
 ## View List of All Events
-
 1. There must be 2 ways to the to the event list page:
     1. On the home page, click "Find an event" link in section 3
     2. On any page, open the user drop down menu and click the "View Events" menu option.
@@ -97,3 +96,32 @@
 4. Content of each event list item should have a pointer cursor on rollover anywhere on the list item.
 5. A horizontal line should be between each of the items in the event list.
 6. The list of events on the event list page should be ordered by date of the event with the most upcoming events at the top.
+
+## Create a Group
+1. The navigation bar should have a "Start a new group" link to the left of the user menu button then the current user is logged in.
+2. If the user clicks anywhere on the "Start a new group" link in Section 3 of the landing page, or the navigation bar, they will be navigated to the create group form page with four sections.
+3. The create group form page should have a title of "Start a new Group"
+4. The first section should include:
+    1. A heading of "Set you group's location"
+    2. A caption of "Showup groups meet locally, in person, and online. We'll connect you with people in your area."
+    3. A text input with a placeholder of "City, ST"
+5. The second section should include:
+    1. A heading of "What will your group's name be?"
+    2. A caption of "Choose a name that will give people a clear idea of what the group is about. Feel free to get creative! You can edit this later if you change your mind."
+    3. A text input with a placeholder of "What is your group name?"
+5. The third section should include:
+    1. A heading of "Describe the purpose of your group."
+    2. A caption of "People will see this when we promote your group, but you'll be able to add to it later, too. 1. What's the purpose of the group? 2. Who should join? 3. What ill you do at your events?
+   3. a text area with a placeholder of "Please write at least 30 characters."
+6. The fourth section should include:
+    1. A select input with a label of "Is this an in-person or online group?
+        - With the options of "In Person" and "Online
+    2. A select input with a label of "Is this group private or public?"
+        - With options of "Private" and "Public
+    3. A text input with the label of "Please add an image URL for your group below:"
+        - With a placeholder of "Image Url"
+7. The submit button should have the text of "Create Group"
+8. Validation messages show under each field with an error if the user tries to submit an incomplete form.
+9. When the group is successfully created, the user is automatically be navigated to the new group's page.
+10. Navigating away and back to the create group form resets any errors and clears all the data entered.
+    - It will display the default state (no errors, empty inputs, button disabled)
