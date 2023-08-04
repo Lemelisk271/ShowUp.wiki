@@ -51,3 +51,16 @@
     1. Create Event
     2. Update
     3. Delete
+
+## View Events for a Group
+1. The list of events on the group details page should begin with an "Events" heading followed by the number of total events for that group in parentheses.
+2. The list of events on the group details page should be ordered by date of the event with the most upcoming events at the top.
+3. Each item in the list of events contains:
+    1. Thumbnail image on the left of the date/time
+    2. start date
+    3. start time
+    4. title
+    5. location
+    6. Description below the thumbnail image of the event
+4. There should be a centered dot between the start date and start time of the event.
+5. Each item in the list of events should have a pointer cursor on rollover anywhere on the list item.
